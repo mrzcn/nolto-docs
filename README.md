@@ -62,4 +62,10 @@ Bu depo, Nolto Teknoloji tarafından desteklenen kurumsal telekomünikasyon ve V
 - **IP PBX & Santraller:** UC1000 ve UC120P serisi santraller, Türkçe kurulum kılavuzları ve CE-LVD/EMC uygunluk sertifikaları.
 
 ---
-*Tüm dökümanlar ilgili üreticilerin resmi kamuya açık yayınlarıdır ve teknik destek amacıyla arşivlenmiştir.*
+## ⚖️ Telif Hakkı ve Kaldırma Talebi
+
+Bu depodaki ve Releases bölümündeki tüm dokümanlar ilgili üreticilerin kamuya açık yayınlarıdır; **telif hakları ve markalar tamamen ilgili üreticilere aittir**. Nolto Teknoloji bu dokümanlar üzerinde hak iddia etmez; yalnızca müşterilerine teknik destek kolaylığı için arşivler. Güncel sürümler için her zaman üreticinin resmi sitesini esas alın.
+
+Hak sahibiyseniz ve bir dokümanın kaldırılmasını istiyorsanız, bu depoda bir [issue açın](https://github.com/mrzcn/nolto-docs/issues/new); doküman gecikmeden kaldırılır.
+
+*All documents are publicly available publications of their respective manufacturers; copyrights and trademarks belong to them. Rights holders can request removal by opening an issue.*
